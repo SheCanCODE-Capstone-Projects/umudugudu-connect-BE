@@ -23,9 +23,6 @@ out/
 # ===== VSCODE =====
 
 # ===== ENVIRONMENT & SECRETS =====
-.env
-.env.local
-.env.production
 application-local.properties
 application-local.yml
 application-prod.properties
@@ -48,3 +45,5 @@ desktop.ini
 *.zip
 *.tar.gz
 .gitignore
+config.bat
+node_modules
